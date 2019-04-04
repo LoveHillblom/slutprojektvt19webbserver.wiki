@@ -10,3 +10,4 @@ Projektet är en webbshop med en databas och produkter. Om jag hinner så ska ja
 3. Funktionalitet (med sekvensdiagram)
 4. Arkitektur (Beskriv filer och mappar)
 5. (Databas med ER-diagram)
+![](https://i.ibb.co/02FvN8C/webbshop-diagram.png)
