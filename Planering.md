@@ -14,9 +14,9 @@ app.rb
 thank.slim
  En tacksida man leds till efter att man gjort ett köp.
 skapa.slim
- - En sida där man skapar användare.
+ En sida där man skapar användare.
 layout.slim
- - Sidan med all layout som inloggningsrutan och "yield" funktionen.
+ Sidan med all layout som inloggningsrutan och "yield" funktionen.
 kundvagn.slim
  Där alla produkter man lagt till visas, även en köpfunktion.
 index.slim
