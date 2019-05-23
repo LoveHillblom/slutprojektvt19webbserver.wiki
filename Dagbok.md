@@ -1,2 +1,6 @@
+Jag har gjort en webbshop där man kan köpa lite olika produkter. Under projektets gång har jag haft många svårigheter jag behövt lösa. Ett stort sådant var att skapa ett så kallat name_id, att hitta idt på en specifik användare. Det visade sig efter ett långt tag att jag var tvungen att göra om outputen till en integer. Andra problem har varit saker som hur man bygger en bra databas och hur man gör ett bra login system. Saker som gick lätt var alla CRUD-funktioner eftersom jag hade erfarenhet från andra projekt. 
+
+Sidan är inte jätte estetisk så det är en sak jag skulle göra bättre om jag gjorde projektet igen. Andra saker jag skulle velat lägga till är en riktig köpsida där man sätter i kortinformation och adress och en funktion som skickar ett mail när ett köp är slutfört. Om man hade mycket tid så hade man även kunnat lägga till en adminsida som kunde lägga till produkter. Ifall det blir många produkter så skulle man kunna lägga till en nav där man kan hitta produkter per kategori. En annan sak som jag tycker fattas är en preview på kundvagnen så att man inte måste gå från produktsidan för att se vad som är i kundvagnen. 
+
 v.13
 Jag planerar att göra en webbshop så idag ska det planeras lite för hur detta projekt ska utföras och börja programmera. Nästa vecka har jag tänkt att jobba på produktsidan.
